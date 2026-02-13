@@ -125,12 +125,10 @@ export default function Login() {
 }
 
 /* 
-ADMIN Login
-    email: mataasnalupa@brs.com
-    password: brgymnalupa456789123
-
-RESIDENT Login
-    email: PUROK4_anna_cruz@brs.com
-    temp password: oturP4wy
-    new password: purok4annacruz  
+ADMIN
+    mataasnalupa
+    brgymnalupa456789123
+RESIDENT
+    PUROK4_anna_cruz
+    purok4annacruz  
 */
